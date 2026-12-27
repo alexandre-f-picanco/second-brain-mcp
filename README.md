@@ -6,7 +6,7 @@ Protótipo autónomo para assistentes que suportam servidores MCP locais (transp
 
 ## Instalação (computador)
 1. Instala Node.js 22 ou posterior.
-2. Descompacta/clona este repositório para uma pasta fixa.
+2. Descarrega o [pacote completo v0.1.0](Second-Brain-MCP-Portatil-Licenciado.zip) (inclui código-fonte, configuração e testes) e descompacta-o numa pasta fixa.
 3. Configura no teu cliente MCP local um servidor `second-brain`, com o seguinte esquema (substitui o caminho absoluto pela localização real):
 
 ```json
@@ -40,4 +40,5 @@ Copyright 2026 Alexandre F. Picanço. O código é disponibilizado nos termos da
 Para uma utilização comercial fora dessas condições, ou uma proposta de parceria ou aquisição de direitos, contacta Alexandre F. Picanço através de [Ponto de Fuga](https://www.alexandrepicanco.pt/) para negociar uma licença separada. Não existe tarifa ou percentagem automática nem autorização comercial implícita.
 
 ## Estado
-Protótipo local testado com 12 ferramentas por JSON-RPC, ainda não testado numa instalação real de outro cliente e distribuição experimental v0.1.0. Licença: [PolyForm Noncommercial 1.0.0](LICENSE.md). Nenhum projeto, conversa ou credencial pessoal acompanha o pacote.
+
+Distribuição experimental v0.1.0, testada localmente com 12 ferramentas por JSON-RPC; ainda não testada numa instalação real de outro cliente. Licença: [PolyForm Noncommercial 1.0.0](LICENSE.md). Nenhum projeto, conversa ou credencial pessoal acompanha o pacote.
