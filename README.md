@@ -9,7 +9,7 @@ Protótipo autónomo para assistentes que suportam servidores MCP locais (transp
 
 ## Instalação (computador)
 1. Instala Node.js 22 ou posterior.
-2. Descarrega o [pacote completo v0.1.0](Second-Brain-MCP-Portatil-Licenciado.zip) (inclui código-fonte e configuração) e descompacta-o numa pasta fixa.
+2. Descarrega o [pacote completo v0.2.0](Second-Brain-MCP-Portatil-Licenciado.zip) (inclui código-fonte e configuração) e descompacta-o numa pasta fixa.
 3. Configura no teu cliente MCP local um servidor `second-brain`, com o seguinte esquema (substitui o caminho absoluto pela localização real):
 
 
@@ -35,8 +35,15 @@ O arquivo é gravado em `~/.second-brain/maps/` de cada utilizador do sistema op
 Funções disponíveis incluem criar/listar mapas, guardar diálogos, procurar memória, rastrear decisões, propor ligações, verificar proveniência e auditar memória. A ferramenta `exportar_mapa` indica o ficheiro JSON existente para importar no site, onde podes visualizar grafo e escultura. **Não existe sincronização automática entre a instalação local e o site hospedado.** Não confundir esta distribuição com a publicação no catálogo OpenAI. Não é compatível com assistentes que não suportem MCP local e não funciona apenas por abrir o GitHub ou no ChatGPT móvel.
 
 
+## Memória multimodal e leitura crítica
+- `registar_decisao`: associa um excerto literal a uma decisão e a estados antes/depois (imagem, som, vídeo, código, modelo 3D ou dados), com origem, versão, data e contexto. Quando o artista indica um ficheiro local autorizado, calcula SHA-256 até 20 MB; pode incorporar uma imagem PNG/JPEG/WebP até 400 000 bytes, apenas a pedido. Os originais ficam no computador. Um SHA fornecido sem ficheiro não é verificado.
+- `explorar_relacoes`: recupera candidatos textuais, critérios criativos, macrorrelações culturais e coincidências de ficheiros. Cada relação tem evidência de fontes distintas. `rever_relacao` preserva a leitura e a decisão do artista sobre ela, incluindo recusas e reformulações.
+- As relações são propostas por regras locais, não interpretação autónoma de áudio, vídeo ou imagens. A comparação visual de imagens incorporadas, o grafo e a escultura continuam disponíveis após importar o mapa no site.
+
+Para atualizar uma instalação anterior, descompacta a v0.2.0 na pasta do plugin (ou aponta o cliente para a nova pasta). Mantém a pasta privada de dados indicada acima e faz uma cópia dos mapas antes da atualização.
+
 ## Método
-Mantém a fonte literal e distingue a decisão humana da proposta do assistente, a evidência da interpretação. As sete fases seguem a a/r/cografia de Pedro Alves da Veiga (https://doi.org/10.34623/y2yd-0x57); a/r/mografia investiga a mediação do processo criativo. O trabalho de Andrej Karpathy sobre [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) inspira a manutenção incremental e a verificação de ligações. A auditoria neste protótipo é estrutural; não prova relações causais nem substitui interpretação artística.
+Mantém a fonte literal e distingue a decisão humana da proposta do assistente, a evidência da interpretação. As sete fases seguem a a/r/cografia de Pedro Alves da Veiga (https://doi.org/10.34623/y2yd-0x57); a/r/mografia investiga a mediação do processo criativo. O trabalho de Andrej Karpathy sobre [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) inspira a manutenção incremental e a verificação de ligações. Cecília Almeida Salles (2006), *Redes da criação*, fundamenta a leitura processual das relações entre referências culturais e decisões criativas; Fayga Ostrower (2001) sustenta a atenção a critérios de seleção. A auditoria neste protótipo é estrutural; não prova relações causais nem substitui interpretação artística.
 
 
 ## Licenciamento e propostas comerciais
@@ -51,4 +58,4 @@ Para uma utilização comercial fora dessas condições, ou uma proposta de parc
 ## Estado
 
 
-Distribuição experimental v0.1.0 com 12 ferramentas MCP, ainda não validada numa instalação independente. Licença: [PolyForm Noncommercial 1.0.0](LICENSE.md). Nenhum projeto, conversa ou credencial pessoal acompanha o pacote.
+Distribuição experimental v0.2.0 com 15 ferramentas MCP, alinhada com os campos e detetores locais de memória multimodal e macrorrelações do Second Brain v50, ainda não validada numa instalação independente. Licença: [PolyForm Noncommercial 1.0.0](LICENSE.md). Nenhum projeto, conversa ou credencial pessoal acompanha o pacote.
